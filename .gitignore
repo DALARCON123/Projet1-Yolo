@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Base de datos SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Videos y archivos grandes
+data/videos/*.mp4
+data/videos/*.avi
+data/outputs/**/*.mp4
+data/outputs/**/*.avi
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Modelos YOLO (son grandes)
+*.pt
