@@ -4,14 +4,26 @@ __pycache__/
 *$py.class
 *.so
 .Python
-venv/
 env/
+venv/
 ENV/
-*.egg-info/
-dist/
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Base de datos SQLite
+# Base de datos
 *.db
 *.sqlite
 *.sqlite3
@@ -21,21 +33,38 @@ data/videos/*.mp4
 data/videos/*.avi
 data/outputs/**/*.mp4
 data/outputs/**/*.avi
+*.mp4
+*.avi
 
-# Archivos temporales
-*.tmp
-*.bak
-*.swp
-*~
+# Modelos YOLO (muy grandes)
+*.pt
+yolov8*.pt
+runs/
 
-# IDE
+# Logs
+*.log
+
+# IDEs
 .vscode/
 .idea/
-*.sublime-*
+*.swp
+*.swo
+*~
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Modelos YOLO (son grandes)
-*.pt
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# CSV grandes (opcional - comenta si quieres incluirlos)
+data/outputs/**/*.csv
+
+# Mantener estructura de carpetas
+!data/videos/.gitkeep
+!data/outputs/.gitkeep
